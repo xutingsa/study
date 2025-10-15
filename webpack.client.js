@@ -11,6 +11,7 @@ module.exports = {
   output: {
     path: path.resolve(__dirname, "./public"),
     filename: 'js/bundle.[hash:5].js',
+    publicPath: '/',
   },
 //   target: "node",
   resolve: {
@@ -25,6 +26,15 @@ module.exports = {
       {
         test: /\.css$/,
         use: [MiniCssExtractPlugin.loader, "css-loader?modules"],
+      },
+      {
+        test: /\.(png|jpg|gif|jpeg)$/,
+        use: [{
+            loader: 'file-loader',
+            options: {
+                name: 'img/[name].[hash:5].[ext]',
+            }
+        }],
       },
       {
         test: /\.jsx?$/,
@@ -42,7 +52,7 @@ module.exports = {
   },
   plugins: [
     new CleanWebpackPlugin({
-        cleanOnceBeforeBuildPatterns: ["**/*", "!favicon.ico"]
+        cleanOnceBeforeBuildPatterns: ["**/*", "!favicon.ico", 'js/*']
     }),
     new MiniCssExtractPlugin({
         filename: 'css/bundle.[hash:5].css',

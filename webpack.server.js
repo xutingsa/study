@@ -8,6 +8,7 @@ module.exports = {
   watch: true,
   output: {
     filename: "server.js",
+    publicPath: "/",
   },
   target: "node",
   resolve: {
@@ -23,7 +24,19 @@ module.exports = {
         test: /\.css$/,
         // 这里不用MiniCssExtractPlugin.loader， 是因为这个会生成一个css文件， 而服务端不需要这个文件， 只需要类样式名和客户端保持一致就行
         // isomorphic-style-loader 会生成类样式名
-        use: [ "isomorphic-style-loader", "css-loader?modules"], 
+        use: ["isomorphic-style-loader", "css-loader?modules"],
+      },
+      {
+        test: /\.(png|jpg|gif|jpeg)$/,
+        use: [
+          {
+            loader: "file-loader",
+            options: {
+              name: "img/[name].[hash:5].[ext]",
+              emitFile: false,  // 不需要生成文件
+            },
+          },
+        ],
       },
       {
         test: /\.jsx?$/,

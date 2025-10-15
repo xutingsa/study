@@ -1,1 +1,0 @@
-{"version":3,"sources":["webpack:///./src/pages/Home/index.css","webpack:///./src/assets/global.css"],"names":[],"mappings":"AAAA;AACA;AACA,C;ACFA;AACA;AACA,C","file":"css/bundle.5edf9.css","sourcesContent":["._32eWrcn39s9XhnxePWTTNF {\r\n    border: 1px solid teal;\r\n}","body{\r\n    color: red;\r\n}"],"sourceRoot":""}

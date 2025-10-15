@@ -77,7 +77,7 @@
 /******/ 	__webpack_require__.o = function(object, property) { return Object.prototype.hasOwnProperty.call(object, property); };
 /******/
 /******/ 	// __webpack_public_path__
-/******/ 	__webpack_require__.p = "";
+/******/ 	__webpack_require__.p = "/";
 /******/
 /******/
 /******/ 	// Load entry module and return exports
@@ -28659,6 +28659,19 @@ if (false) {} else {
 
 /***/ }),
 
+/***/ "./src/assets/home.jpg":
+/*!*****************************!*\
+  !*** ./src/assets/home.jpg ***!
+  \*****************************/
+/*! exports provided: default */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony default export */ __webpack_exports__["default"] = (__webpack_require__.p + "img/home.06539.jpg");
+
+/***/ }),
+
 /***/ "./src/client/App.jsx":
 /*!****************************!*\
   !*** ./src/client/App.jsx ***!
@@ -28721,7 +28734,7 @@ react_dom__WEBPACK_IMPORTED_MODULE_1___default.a.hydrate(/*#__PURE__*/react__WEB
 /***/ (function(module, exports, __webpack_require__) {
 
 // extracted by mini-css-extract-plugin
-module.exports = {"beauty-button":"_32eWrcn39s9XhnxePWTTNF"};
+module.exports = {"beautyButton":"_3ZCvRNzbGrTn596X7CUvHX","homeImg":"_2JjEZ2CLVFd65qh4Cpzgre","homeBgImage":"_cV3MeW8g17Q4nBWqwRRF"};
 
 /***/ }),
 
@@ -28739,12 +28752,20 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./index.css */ "./src/pages/Home/index.css");
 /* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_index_css__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var _assets_home_jpg__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @/assets/home.jpg */ "./src/assets/home.jpg");
+
 
 
 function Index() {
   const [count, setCount] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(0);
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", null, "Home: ", count), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
-    className: _index_css__WEBPACK_IMPORTED_MODULE_1___default.a["beauty-button"],
+  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", null, "Home: ", count), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("img", {
+    src: _assets_home_jpg__WEBPACK_IMPORTED_MODULE_2__["default"],
+    alt: "home",
+    className: _index_css__WEBPACK_IMPORTED_MODULE_1___default.a.homeImg
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+    className: _index_css__WEBPACK_IMPORTED_MODULE_1___default.a.homeBgImage
+  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
+    className: _index_css__WEBPACK_IMPORTED_MODULE_1___default.a.beautyButton,
     onClick: () => setCount(count + 1)
   }, "\u589E\u52A0"));
 }
@@ -28752,4 +28773,4 @@ function Index() {
 /***/ })
 
 /******/ });
-//# sourceMappingURL=bundle.5edf9.js.map
+//# sourceMappingURL=bundle.6e9c2.js.map

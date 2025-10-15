@@ -1,5 +1,11 @@
-import React from "react";
+import React, { useState } from "react";
 
 export default function Index() {
-  return <h1>Home 页面对对对</h1>;
+  const [count, setCount] = useState(0);
+  return (
+    <>
+      <h1>Home: {count}</h1>
+      <button onClick={() => setCount(count + 1)}>增加</button>
+    </>
+  );
 }

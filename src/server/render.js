@@ -2,6 +2,7 @@ import React from "react";
 import App from "@/server/App";
 // import ReactDom from "react-dom";
 import { renderToString } from "react-dom/server";
+import getScript from "./getScript";
 
 export default (req, res) => {
     const componetHtml = renderToString(<App />);
@@ -15,6 +16,7 @@ export default (req, res) => {
       </head>
         <body>
           <div id="root">${componetHtml}</div>
+          ${getScript()}
         </body>
       </html>
       `;

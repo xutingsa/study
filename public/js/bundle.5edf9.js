@@ -28648,6 +28648,17 @@ if (false) {} else {
 
 /***/ }),
 
+/***/ "./src/assets/global.css":
+/*!*******************************!*\
+  !*** ./src/assets/global.css ***!
+  \*******************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+
+/***/ }),
+
 /***/ "./src/client/App.jsx":
 /*!****************************!*\
   !*** ./src/client/App.jsx ***!
@@ -28661,6 +28672,9 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _pages_Home__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @/pages/Home */ "./src/pages/Home/index.jsx");
+/* harmony import */ var _assets_global_css__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../assets/global.css */ "./src/assets/global.css");
+/* harmony import */ var _assets_global_css__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_assets_global_css__WEBPACK_IMPORTED_MODULE_2__);
+
 
 
 function App() {
@@ -28699,6 +28713,18 @@ react_dom__WEBPACK_IMPORTED_MODULE_1___default.a.hydrate(/*#__PURE__*/react__WEB
 
 /***/ }),
 
+/***/ "./src/pages/Home/index.css":
+/*!**********************************!*\
+  !*** ./src/pages/Home/index.css ***!
+  \**********************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+module.exports = {"beauty-button":"_32eWrcn39s9XhnxePWTTNF"};
+
+/***/ }),
+
 /***/ "./src/pages/Home/index.jsx":
 /*!**********************************!*\
   !*** ./src/pages/Home/index.jsx ***!
@@ -28711,10 +28737,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return Index; });
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./index.css */ "./src/pages/Home/index.css");
+/* harmony import */ var _index_css__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_index_css__WEBPACK_IMPORTED_MODULE_1__);
+
 
 function Index() {
   const [count, setCount] = Object(react__WEBPACK_IMPORTED_MODULE_0__["useState"])(0);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_0___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h1", null, "Home: ", count), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
+    className: _index_css__WEBPACK_IMPORTED_MODULE_1___default.a["beauty-button"],
     onClick: () => setCount(count + 1)
   }, "\u589E\u52A0"));
 }
@@ -28722,4 +28752,4 @@ function Index() {
 /***/ })
 
 /******/ });
-//# sourceMappingURL=bundle.046be.js.map
+//# sourceMappingURL=bundle.5edf9.js.map

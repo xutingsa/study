@@ -1,6 +1,7 @@
 const path = require("path");
 // const nodeExternals = require("webpack-node-externals");
 const { CleanWebpackPlugin } = require("clean-webpack-plugin");
+const MiniCssExtractPlugin = require("mini-css-extract-plugin");
 
 module.exports = {
   mode: "development",
@@ -8,8 +9,8 @@ module.exports = {
   entry: "./src/client/index.js",
   watch: true,
   output: {
-    path: path.resolve(__dirname, "./public/js"),
-    filename: 'bundle.[hash:5].js',
+    path: path.resolve(__dirname, "./public"),
+    filename: 'js/bundle.[hash:5].js',
   },
 //   target: "node",
   resolve: {
@@ -21,6 +22,10 @@ module.exports = {
 //   externals: [nodeExternals()], // 忽略 node_modules 中的文件, 不需要打包
   module: {
     rules: [
+      {
+        test: /\.css$/,
+        use: [MiniCssExtractPlugin.loader, "css-loader?modules"],
+      },
       {
         test: /\.jsx?$/,
         exclude: /node_modules/, // 不需要解析 node_modules 中的文件
@@ -38,6 +43,9 @@ module.exports = {
   plugins: [
     new CleanWebpackPlugin({
         cleanOnceBeforeBuildPatterns: ["**/*", "!favicon.ico"]
+    }),
+    new MiniCssExtractPlugin({
+        filename: 'css/bundle.[hash:5].css',
     }),
   ],
 };
